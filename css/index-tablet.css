@@ -1,0 +1,80 @@
+/* Title */
+
+.title-main-div-logo {
+    display: none;
+}
+
+.title-main-div {
+    padding-top: 20px;
+    padding-bottom: 30px;
+}
+
+.title-title {
+    font-weight: 800;
+    font-size: 40px;
+    line-height: 1;
+    width: 450px;
+    margin-bottom: 15px;
+}
+
+.title-text {
+    font-size: 16px;
+    width: 450px;
+}
+
+/* services */
+
+.services-list {
+    justify-content: center;
+
+}
+
+/* Choose */
+
+.choose-list {
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 75px;
+    column-gap: 72px;
+}
+
+/* Work */
+
+.work-abs-div {
+    flex-direction: column;
+    gap: 50px;
+}
+
+.work-main-img {
+    width: 100%;
+    height: 100%;
+}
+
+/* Pain */
+
+.pain-list {
+    gap: 50px;
+}
+
+/* Contact */
+
+.contact-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding-bottom: 130px;
+    padding-top: 200px;
+}
+
+.contact-map {
+    width: 736px;
+    height: 285px;
+
+    margin-top: 100px;
+}
+
+.contact-img {
+    display: none;
+}

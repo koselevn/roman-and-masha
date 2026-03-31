@@ -1,0 +1,2 @@
+/index-uk.html
+/index-en.html
